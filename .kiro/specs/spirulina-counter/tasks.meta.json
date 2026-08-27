@@ -1,0 +1,231 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create directory structure and requirements files": [
+      {
+        "executionId": "7c3aaff0-b1d9-4e58-8ec6-7eee4b86b864",
+        "chatSessionId": "sess_e5d6838b-2990-4fe0-86cb-90ffbe884617",
+        "timestamp": 1787772456453
+      },
+      {
+        "executionId": "7c3aaff0-b1d9-4e58-8ec6-7eee4b86b864",
+        "chatSessionId": "sess_e5d6838b-2990-4fe0-86cb-90ffbe884617",
+        "timestamp": 1787787756111
+      }
+    ],
+    "1.2 Define shared data models and constants": [
+      {
+        "executionId": "7c3aaff0-b1d9-4e58-8ec6-7eee4b86b864",
+        "chatSessionId": "sess_e5d6838b-2990-4fe0-86cb-90ffbe884617",
+        "timestamp": 1787772456484
+      },
+      {
+        "executionId": "7c3aaff0-b1d9-4e58-8ec6-7eee4b86b864",
+        "chatSessionId": "sess_e5d6838b-2990-4fe0-86cb-90ffbe884617",
+        "timestamp": 1787787756220
+      }
+    ],
+    "1. Set up project structure and shared utilities": [
+      {
+        "executionId": "7c3aaff0-b1d9-4e58-8ec6-7eee4b86b864",
+        "chatSessionId": "sess_e5d6838b-2990-4fe0-86cb-90ffbe884617",
+        "timestamp": 1787787756381
+      }
+    ],
+    "2.1 Implement camera initialization and stream display": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787768503
+      },
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787777000
+      }
+    ],
+    "2.2 Implement ROI cropping and micrograph saving": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787768623
+      }
+    ],
+    "2.3 Write property tests for capture module": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787768711
+      }
+    ],
+    "3.1 Implement MobileNetV2 model building and data pipeline": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787768797
+      },
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787777734
+      }
+    ],
+    "3.2 Implement training loop and model saving": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787768843
+      }
+    ],
+    "3.3 Implement Grad-CAM visualization export": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787768891
+      }
+    ],
+    "3.4 Write property test for Grad-CAM overlay": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787768933
+      }
+    ],
+    "4.1 Implement INT8 quantization pipeline": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787768981
+      },
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787778530
+      }
+    ],
+    "4.2 Write unit tests for quantization module": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769077
+      }
+    ],
+    "5. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769144
+      }
+    ],
+    "6.1 Implement InferenceEngine class": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769186
+      }
+    ],
+    "6.2 Write property tests for inference engine": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769259
+      }
+    ],
+    "7.1 Implement MotorController class": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769286
+      }
+    ],
+    "7.2 Write property tests for motor controller": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769318
+      }
+    ],
+    "8.1 Implement FramePipeline class": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769346
+      }
+    ],
+    "8.2 Write property tests for frame pipeline counting logic": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769384
+      }
+    ],
+    "9.1 Implement Flask routes and dashboard": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769425
+      }
+    ],
+    "9.2 Write integration tests for Flask routes": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769467
+      }
+    ],
+    "10.1 Wire all app.py components together": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769703
+      }
+    ],
+    "11. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787769972
+      }
+    ],
+    "12.1 Implement BenchmarkRunner class": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787770018
+      }
+    ],
+    "12.2 Implement benchmark CLI (`main()`)": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787770049
+      }
+    ],
+    "12.3 Write property tests for benchmark module": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787770184
+      }
+    ],
+    "13.1 Set up pytest configuration and conftest": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787770233
+      },
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787779396
+      }
+    ],
+    "14. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "03070392-ea6b-4269-855c-ff9c01900acf",
+        "chatSessionId": "sess_97b8955f-7c52-4430-8f72-2a6ebc5d142d",
+        "timestamp": 1787787770292
+      }
+    ]
+  }
+}
